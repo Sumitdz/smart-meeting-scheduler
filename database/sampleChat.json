@@ -1,0 +1,17 @@
+[
+  {
+    "name": "Sumit",
+    "message": "Hey team, I am available at 3:00pm or 4:30pm",
+    "timestamp": "2025-08-03 12:41:24"
+  },
+  {
+    "name": "Aman",
+    "message": "3:00pm works for me",
+    "timestamp": "2025-08-03 12:42:10"
+  },
+  {
+    "name": "Harsh",
+    "message": "I prefer 4:30pm but 3:00pm is okay too",
+    "timestamp": "2025-08-03 12:42:45"
+  }
+]
